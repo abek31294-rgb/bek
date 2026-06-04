@@ -1,0 +1,6 @@
+{
+  "name": "Alym Barbershop",
+  "description": "A luxury, high-end barbershop experience in Los Angeles featuring artisanal haircuts, straight-razor hot towel shaves, bespoke master grooming, and a personalized AI Style Consultation suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
